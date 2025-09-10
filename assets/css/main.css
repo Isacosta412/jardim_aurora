@@ -1,0 +1,185 @@
+@charset "UTF-8";
+
+/* Fontes */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat:wght@400;600&family=Great+Vibes&display=swap");
+
+/* Paleta de cores suaves */
+  :root {
+  --verde-claro: #CDE8D6;
+  --amarelo-suave: #FCE8B2;
+  --rosa-delicado: #FADADD;
+  --bege-claro: #FFF9F3;
+  --texto-escuro: #444;
+  --laranja-claro: #F9CBA5; /* novo tom */
+}
+}
+/* Container do carrossel */
+.carousel-container {
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Imagens do carrossel */
+.carousel-img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Legendas com fundo suave */
+.bg-caption {
+  background-color: rgba(255, 249, 243, 0.85);
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: var(--texto-escuro);
+  backdrop-filter: blur(3px);
+}
+
+.carousel-caption h5 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--verde-claro);
+}
+
+.carousel-caption p {
+  font-size: 1rem;
+  color: var(--texto-escuro);
+}
+
+/* Botões de navegação visíveis e centralizados */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--verde-claro);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 250px;
+  }
+
+  .carousel-caption h5 {
+    font-size: 1.2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+}
+/* Reset básico */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--bege-claro);
+  color: var(--texto-escuro);
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  color: var(--verde-claro);
+}
+
+/* Slogan */
+.slogan {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.8rem;
+  color: var(--amarelo-suave);
+}
+
+/* Navbar */
+.navbar {
+  background-color:#00d447	;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--rosa-delicado) !important;
+}
+
+/* Botões */
+.btn-success {
+  background-color: var(--laranja-claro);
+  border: none;
+  color: var(--texto-escuro);
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: var(--rosa-delicado);
+  color: white;
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  background-color: white;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Imagens da equipe */
+.rounded-circle {
+  border: 4px solid var(--rosa-delicado);
+}
+
+/* Rodapé */
+footer {
+  background-color: var(--verde-claro);
+  color: #444;
+  font-weight: 500;
+}
+
+/* Formulários */
+form label {
+  font-weight: 600;
+  color: var(--verde-claro);
+}
+
+form input, form textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Depoimentos */
+#depoimentos .card {
+  background-color: white;
+  border-left: 5px solid var(--amarelo-suave);
+}
+
+/* Responsividade extra */
+@media (max-width: 768px) {
+  .navbar-brand img {
+    width: 40px;
+  }
+
+  .slogan {
+    font-size: 1.4rem;
+  }
+}
